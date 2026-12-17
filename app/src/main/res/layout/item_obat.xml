@@ -6,7 +6,9 @@
     android:layout_margin="6dp"
     app:cardBackgroundColor="@color/white"
     app:cardCornerRadius="14dp"
-    app:cardElevation="2dp">
+    app:cardElevation="0dp"
+    app:strokeColor="@color/light_gray"
+    app:strokeWidth="1dp">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -53,7 +55,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:textColor="@color/soft_teal"
+            android:textColor="@color/teal_dark"
             android:textSize="13sp"
             android:textStyle="bold" />
 
@@ -67,6 +69,6 @@
             android:textAllCaps="false"
             android:textColor="@color/white"
             app:backgroundTint="@color/coral"
-            app:cornerRadius="22dp" />
+            app:cornerRadius="12dp" />
     </LinearLayout>
 </com.google.android.material.card.MaterialCardView>

@@ -33,9 +33,9 @@
         android:id="@+id/cardLogin"
         android:layout_width="320dp"
         android:layout_height="wrap_content"
-        app:cardBackgroundColor="@color/warm_white"
-        app:cardCornerRadius="32dp"
-        app:cardElevation="12dp"
+        app:cardBackgroundColor="@color/white"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="8dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -43,8 +43,8 @@
         app:layout_constraintVertical_bias="0.6">
 
         <androidx.constraintlayout.widget.ConstraintLayout
-            android:layout_width="335dp"
-            android:layout_height="match_parent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
             android:padding="24dp">
 
             <!-- Email -->
@@ -55,13 +55,13 @@
                 android:layout_height="wrap_content"
                 android:hint="Alamat Email"
 
-                app:boxCornerRadiusBottomEnd="18dp"
-                app:boxCornerRadiusBottomStart="18dp"
-                app:boxCornerRadiusTopEnd="18dp"
-                app:boxCornerRadiusTopStart="18dp"
+                app:boxCornerRadiusBottomEnd="12dp"
+                app:boxCornerRadiusBottomStart="12dp"
+                app:boxCornerRadiusTopEnd="12dp"
+                app:boxCornerRadiusTopStart="12dp"
 
-                app:boxStrokeColor="@color/cafe_teal"
-                app:hintTextColor="@color/cafe_teal"
+                app:boxStrokeColor="@color/deep_teal"
+                app:hintTextColor="@color/deep_teal"
 
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
@@ -74,7 +74,7 @@
                     android:imeOptions="actionNext"
                     android:inputType="textEmailAddress"
                     android:textColor="@color/deep_teal"
-                    android:textColorHint="#777777" />
+                    android:textColorHint="@color/gray_blue" />
 
             </com.google.android.material.textfield.TextInputLayout>
 
@@ -88,15 +88,15 @@
                 android:layout_marginTop="12dp"
                 android:hint="Kata Sandi"
 
-                app:boxCornerRadiusBottomEnd="18dp"
-                app:boxCornerRadiusBottomStart="18dp"
-                app:boxCornerRadiusTopEnd="18dp"
-                app:boxCornerRadiusTopStart="18dp"
+                app:boxCornerRadiusBottomEnd="12dp"
+                app:boxCornerRadiusBottomStart="12dp"
+                app:boxCornerRadiusTopEnd="12dp"
+                app:boxCornerRadiusTopStart="12dp"
 
-                app:boxStrokeColor="@color/cafe_teal"
+                app:boxStrokeColor="@color/deep_teal"
                 app:endIconMode="password_toggle"
-                app:endIconTint="@color/cafe_teal"
-                app:hintTextColor="@color/cafe_teal"
+                app:endIconTint="@color/gray_blue"
+                app:hintTextColor="@color/deep_teal"
 
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
@@ -109,7 +109,7 @@
                     android:imeOptions="actionDone"
                     android:inputType="textPassword"
                     android:textColor="@color/deep_teal"
-                    android:textColorHint="#777777" />
+                    android:textColorHint="@color/gray_blue" />
 
             </com.google.android.material.textfield.TextInputLayout>
 
@@ -117,22 +117,22 @@
             <!-- Tombol Login -->
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/BtnLogin"
-                android:layout_width="205dp"
-                android:layout_height="43dp"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
                 android:layout_marginTop="20dp"
                 android:text="Login"
                 android:textAllCaps="false"
-                android:textColor="@color/warm_white"
+                android:textColor="@color/white"
                 android:textSize="16sp"
                 android:textStyle="bold"
 
                 app:backgroundTint="@color/coral"
-                app:cornerRadius="28dp"
+                app:cornerRadius="14dp"
                 app:layout_constraintEnd_toEndOf="parent"
 
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/tilPassword"
-                app:rippleColor="@color/deep_teal" />
+                app:rippleColor="@color/coral_light" />
 
         </androidx.constraintlayout.widget.ConstraintLayout>
 

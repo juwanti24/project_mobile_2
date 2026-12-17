@@ -1,22 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <color name="deep_teal">#195A5F</color>
-    <color name="cafe_teal">#12B8B0</color>
-    <color name="coral">#D97F6C</color>
-    <color name="warm_white">#F3EDE6</color>
-    <color name="soft_teal">#4A8F92</color>
-    <color name="white">#FFFFFF</color>
+    <!-- Palet teal + coral + krem (palet awal).
+         Warna yang ditandai "diperbaiki" dibuat lebih gelap supaya teks mudah dibaca
+         (kontras minimal 4.5 terhadap latar putih/krem). -->
+    <color name="deep_teal">#195A5F</color>   <!-- utama: teks judul, header -->
+    <color name="cafe_teal">#12B8B0</color>   <!-- teal terang untuk gradien -->
+    <color name="coral">#A9563F</color>       <!-- aksen: tombol (diperbaiki, dulu #D97F6C) -->
+    <color name="warm_white">#F3EDE6</color>  <!-- latar halaman -->
+    <color name="soft_teal">#3A7477</color>   <!-- teal sekunder (diperbaiki, dulu #4A8F92) -->
+    <color name="white">#FFFFFF</color>       <!-- kartu -->
 
-    <!-- Tambahan dari palet Figma -->
     <color name="black">#000000</color>
     <color name="light_blue">#C5D7E3</color>
-    <color name="mint_teal">#96CDCA</color>
-    <color name="navy">#2E4057</color>
-    <color name="gray_blue">#9CA3AF</color>
-    <color name="teal_dark">#1A7A7A</color>
-    <color name="pale_blue">#E1E8F0</color>
-    <color name="light_gray">#D9D9D9</color>
-    <color name="coral_light">#F8E1DC</color>
+    <color name="mint_teal">#96CDCA</color>   <!-- latar label "Dianjurkan" -->
+    <color name="navy">#2E4057</color>        <!-- teks isi -->
+    <color name="gray_blue">#5B6B73</color>   <!-- teks sekunder (diperbaiki, dulu #9CA3AF) -->
+    <color name="teal_dark">#1A7A7A</color>   <!-- status "Tersedia" -->
+    <color name="pale_blue">#E1E8F0</color>   <!-- latar kotak ikon -->
+    <color name="light_gray">#D9D9D9</color>  <!-- garis tepi kartu -->
+    <color name="coral_light">#F8E1DC</color> <!-- latar label coral -->
 
 </resources>

@@ -24,7 +24,7 @@
         android:layout_marginTop="4dp"
         android:layout_marginEnd="20dp"
         android:text="Pilih penyakit untuk melihat makanan yang dianjurkan dan yang perlu dihindari."
-        android:textColor="@color/soft_teal"
+        android:textColor="@color/gray_blue"
         android:textSize="13sp" />
 
     <!-- Chip filter penyakit (gaya sama dengan chip Konsultasi) -->
@@ -48,7 +48,7 @@
             android:textColor="@color/chip_text"
             app:checkedIconVisible="false"
             app:chipBackgroundColor="@color/chip_bg"
-            app:chipStrokeColor="@color/deep_teal"
+            app:chipStrokeColor="@color/light_gray"
             app:chipStrokeWidth="1dp" />
 
         <com.google.android.material.chip.Chip
@@ -60,7 +60,7 @@
             android:textColor="@color/chip_text"
             app:checkedIconVisible="false"
             app:chipBackgroundColor="@color/chip_bg"
-            app:chipStrokeColor="@color/deep_teal"
+            app:chipStrokeColor="@color/light_gray"
             app:chipStrokeWidth="1dp" />
 
         <com.google.android.material.chip.Chip
@@ -72,7 +72,7 @@
             android:textColor="@color/chip_text"
             app:checkedIconVisible="false"
             app:chipBackgroundColor="@color/chip_bg"
-            app:chipStrokeColor="@color/deep_teal"
+            app:chipStrokeColor="@color/light_gray"
             app:chipStrokeWidth="1dp" />
 
         <com.google.android.material.chip.Chip
@@ -84,7 +84,7 @@
             android:textColor="@color/chip_text"
             app:checkedIconVisible="false"
             app:chipBackgroundColor="@color/chip_bg"
-            app:chipStrokeColor="@color/deep_teal"
+            app:chipStrokeColor="@color/light_gray"
             app:chipStrokeWidth="1dp" />
 
         <com.google.android.material.chip.Chip
@@ -96,7 +96,7 @@
             android:textColor="@color/chip_text"
             app:checkedIconVisible="false"
             app:chipBackgroundColor="@color/chip_bg"
-            app:chipStrokeColor="@color/deep_teal"
+            app:chipStrokeColor="@color/light_gray"
             app:chipStrokeWidth="1dp" />
 
         <com.google.android.material.chip.Chip
@@ -108,7 +108,7 @@
             android:textColor="@color/chip_text"
             app:checkedIconVisible="false"
             app:chipBackgroundColor="@color/chip_bg"
-            app:chipStrokeColor="@color/deep_teal"
+            app:chipStrokeColor="@color/light_gray"
             app:chipStrokeWidth="1dp" />
     </com.google.android.material.chip.ChipGroup>
 
@@ -118,7 +118,7 @@
         android:layout_marginStart="20dp"
         android:layout_marginTop="8dp"
         android:text="Saran ini hanya pendukung, tetap ikuti anjuran dokter."
-        android:textColor="@color/soft_teal"
+        android:textColor="@color/gray_blue"
         android:textSize="11sp"
         android:textStyle="italic" />
 

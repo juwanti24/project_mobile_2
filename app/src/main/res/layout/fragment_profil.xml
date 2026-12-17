@@ -14,8 +14,8 @@
         android:layout_height="wrap_content"
         android:fontFamily="@font/inter"
         android:text="Profil"
-        android:textColor="@color/soft_teal"
-        android:textSize="16sp"
+        android:textColor="@color/deep_teal"
+        android:textSize="20sp"
         android:textStyle="bold" />
 
     <!-- Avatar + badge edit -->
@@ -49,7 +49,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="12dp"
         android:fontFamily="@font/inter"
-        android:text="Nama"
+        android:text="name"
         android:textColor="@color/deep_teal"
         android:textSize="18sp"
         android:textStyle="bold" />
@@ -60,7 +60,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="2dp"
         android:fontFamily="@font/inter"
-        android:textColor="@color/deep_teal"
+        android:textColor="@color/gray_blue"
         android:textSize="14sp" />
 
     <TextView
@@ -87,6 +87,7 @@
 
         <!-- Data Diri -->
         <LinearLayout
+            android:id="@+id/menuDataDiri"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="?attr/selectableItemBackground"
@@ -137,6 +138,7 @@
 
         <!-- Kontak darurat -->
         <LinearLayout
+            android:id="@+id/menuKontak"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="?attr/selectableItemBackground"
@@ -173,7 +175,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:fontFamily="@font/inter"
-                    android:text="2 kontak tersimpan"
+                    android:text="3 kontak tersimpan"
                     android:textColor="@color/gray_blue"
                     android:textSize="12sp" />
             </LinearLayout>

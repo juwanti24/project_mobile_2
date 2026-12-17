@@ -23,12 +23,13 @@
     </FrameLayout>
 
     <TextView
-        android:layout_width="wrap_content"
+        android:layout_width="236dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="32dp"
+        android:gravity="center"
         android:text="Rekam Medis di Genggaman"
         android:textColor="@color/coral"
-        android:textSize="24sp"
+        android:textSize="26sp"
         android:textStyle="bold" />
 
     <TextView
@@ -37,5 +38,6 @@
         android:layout_marginTop="12dp"
         android:gravity="center"
         android:text="Diagnosa, langkah pengobatan, dan resep tersimpan rapi kapan pun dibutuhkan."        android:textColor="@color/navy"
+        android:lineSpacingExtra="4dp"
         android:textSize="15sp" />
 </LinearLayout>

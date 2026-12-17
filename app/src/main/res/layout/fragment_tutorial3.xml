@@ -28,7 +28,7 @@
         android:layout_marginTop="32dp"
         android:text="Obat Tak Terlewat"
         android:textColor="@color/deep_teal"
-        android:textSize="24sp"
+        android:textSize="26sp"
         android:textStyle="bold" />
 
     <TextView
@@ -38,5 +38,6 @@
         android:gravity="center"
         android:text="Pengingat minum obat menjaga pengobatanmu tetap teratur."
         android:textColor="@color/navy"
+        android:lineSpacingExtra="4dp"
         android:textSize="15sp" />
 </LinearLayout>

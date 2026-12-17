@@ -1,7 +1,13 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
-    <style name="Base.Theme.Project_Juwan" parent="Theme.MaterialComponents.DayNight.NoActionBar">        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    <style name="Base.Theme.Project_Juwan" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Warna bawaan komponen Material (input, dialog, progress) -->
+        <item name="colorPrimary">@color/deep_teal</item>
+        <item name="colorPrimaryVariant">@color/deep_teal</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/coral</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:windowBackground">@color/warm_white</item>
         <item name="android:fontFamily">@font/inter</item>
         <item name="fontFamily">@font/inter</item>
     </style>

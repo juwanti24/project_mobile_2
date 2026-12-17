@@ -34,7 +34,10 @@ class BaseActivity : AppCompatActivity() {
 
         ViewCompat.setOnApplyWindowInsetsListener(binding.root) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
+            // Padding bawah tidak dipasang di sini supaya latar putih bottom nav
+            // memanjang sampai bawah layar. BottomNavigationView sudah otomatis
+            // memberi jarak sendiri dari gesture bar.
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, 0)
             insets
         }
 
