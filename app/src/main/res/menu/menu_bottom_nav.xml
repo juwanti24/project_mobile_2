@@ -12,6 +12,11 @@
         android:id="@+id/nav_rekam"
         android:icon="@drawable/ic_description"
         android:title="Rekam Medis" />
+    <!-- P14: menu ke-5, halaman Saran Makanan -->
+    <item
+        android:id="@+id/nav_saran"
+        android:icon="@drawable/ic_restaurant"
+        android:title="Makanan" />
     <item
         android:id="@+id/nav_profil"
         android:icon="@drawable/ic_person"

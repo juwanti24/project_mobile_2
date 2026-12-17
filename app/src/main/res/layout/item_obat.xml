@@ -46,5 +46,27 @@
             android:layout_marginTop="6dp"
             android:textColor="@color/gray_blue"
             android:textSize="12sp" />
+
+        <!-- P14: progres konsumsi hari ini -->
+        <TextView
+            android:id="@+id/tvKonsumsi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/soft_teal"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <!-- P14: tombol catat konsumsi (PATCH obat) -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnKonsumsi"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="8dp"
+            android:text="Tandai Dikonsumsi"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            app:backgroundTint="@color/coral"
+            app:cornerRadius="22dp" />
     </LinearLayout>
 </com.google.android.material.card.MaterialCardView>

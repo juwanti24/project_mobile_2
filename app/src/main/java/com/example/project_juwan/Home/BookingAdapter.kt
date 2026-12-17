@@ -3,12 +3,12 @@ package com.example.project_juwan.Home
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
-import com.example.project_juwan.data.entity.BookingEntity
+import com.example.project_juwan.data.model.Booking
 import com.example.project_juwan.databinding.ItemBookingBinding
 
 class BookingAdapter(
-    private var list: List<BookingEntity>,
-    private val onClick: (BookingEntity) -> Unit
+    private var list: List<Booking>,
+    private val onClick: (Booking) -> Unit
 ) : RecyclerView.Adapter<BookingAdapter.VH>() {
 
     class VH(val b: ItemBookingBinding) : RecyclerView.ViewHolder(b.root)
@@ -27,7 +27,7 @@ class BookingAdapter(
 
     override fun getItemCount() = list.size
 
-    fun updateData(newList: List<BookingEntity>) {
+    fun updateData(newList: List<Booking>) {
         list = newList
         notifyDataSetChanged()
     }

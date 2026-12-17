@@ -6,11 +6,11 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.core.content.ContextCompat
 import androidx.fragment.app.Fragment
+import androidx.lifecycle.lifecycleScope
 import com.example.project_juwan.R
+import com.example.project_juwan.data.api.RetrofitClient
 import com.example.project_juwan.databinding.FragmentRekamBinding
 import com.google.android.material.tabs.TabLayoutMediator
-import androidx.lifecycle.lifecycleScope
-import com.example.project_juwan.data.AppDatabase
 import kotlinx.coroutines.launch
 
 class RekamFragment : Fragment() {
@@ -39,10 +39,6 @@ class RekamFragment : Fragment() {
                 1 -> {
                     tab.text = "Obat"
                     tab.icon = ContextCompat.getDrawable(requireContext(), R.drawable.ic_medication)
-                    // Badge angka jumlah obat
-                    val badge = tab.getOrCreateBadge()
-                    badge.isVisible = true
-                    badge.number = RekamData.daftarObat.size
                 }
             }
         }.attach()
@@ -53,12 +49,28 @@ class RekamFragment : Fragment() {
         if (_binding != null) muatJumlah()
     }
 
+    // Jumlah catatan medis (booking Selesai) dan badge jumlah obat, dari Supabase
     private fun muatJumlah() {
         viewLifecycleOwner.lifecycleScope.launch {
-            val jumlah = AppDatabase.getInstance(requireContext()).bookingDao().getRiwayat().size
-            _binding?.tvJumlah?.text = "$jumlah catatan medis"
+            try {
+                val api = RetrofitClient.service
+                val key = RetrofitClient.API_KEY
+
+                val riwayat = api.getBooking(key, statusFilter = "eq.Selesai")
+                val obat = api.getObat(key)
+
+                val bind = _binding ?: return@launch
+                bind.tvJumlah.text = "${riwayat.size} catatan medis"
+
+                val badge = bind.tabLayout.getTabAt(1)?.getOrCreateBadge()
+                badge?.isVisible = obat.isNotEmpty()
+                badge?.number = obat.size
+            } catch (e: Exception) {
+                _binding?.tvJumlah?.text = "Gagal memuat data"
+            }
         }
     }
+
     override fun onDestroyView() {
         super.onDestroyView()
         _binding = null

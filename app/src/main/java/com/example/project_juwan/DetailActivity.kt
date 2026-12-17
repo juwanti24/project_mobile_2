@@ -2,11 +2,15 @@ package com.example.project_juwan
 
 import android.content.Intent
 import android.os.Bundle
+import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.lifecycle.lifecycleScope
+import com.example.project_juwan.data.api.RetrofitClient
 import com.example.project_juwan.databinding.ActivityDetailBinding
+import kotlinx.coroutines.launch
 
 class DetailActivity : AppCompatActivity() {
     private lateinit var binding: ActivityDetailBinding
@@ -36,19 +40,50 @@ class DetailActivity : AppCompatActivity() {
             insets
         }
 
-        // Data dari daftar Rekam Medis: "tanggal\njudul - dokter\ncatatan"
-        val data = intent.getStringExtra("judul")
-        if (data != null) {
-            val baris = data.split("\n")
-            val baris2 = baris.getOrElse(1) { "" }
-
-            binding.tvTanggal.text = baris.getOrElse(0) { "" }
-            binding.tvJudul.text = baris2.substringBefore(" - ")
-            binding.tvDokter.text = baris2.substringAfter(" - ")
-            binding.tvCatatan.text = baris.getOrElse(2) { "-" }
-        }
+        // Dari daftar Rekam Medis cukup kirim id booking: intent.putExtra("id", booking.id)
+        val id = intent.getLongExtra("id", 0)
+        muatDetail(id)
 
         binding.BtnKembali.setOnClickListener { finish() }
+    }
+
+    private fun muatDetail(id: Long) {
+        lifecycleScope.launch {
+            try {
+                val api = RetrofitClient.service
+                val key = RetrofitClient.API_KEY
+
+                // GET booking?id=eq.N
+                val booking = api.getBooking(key, idFilter = "eq.$id").firstOrNull()
+                if (booking == null) {
+                    Toast.makeText(this@DetailActivity, "Data tidak ditemukan", Toast.LENGTH_SHORT).show()
+                    return@launch
+                }
+
+                val keluhan = booking.keluhan ?: ""
+                binding.tvJudul.text = "Konsultasi ${booking.spesialis ?: ""}".trim()
+                binding.tvTanggal.text = booking.tanggalLengkap()
+                binding.tvDokter.text = booking.namaDokter ?: "-"
+                binding.tvDiagnosa.text = booking.diagnosa ?: "-"
+                binding.tvCatatan.text = keluhan.ifBlank { "-" }
+                binding.tvLangkah.text = booking.langkahPengobatan ?: "-"
+
+                // Fitur unik: saran makanan berdasarkan keluhan (if-else)
+                binding.tvSaranMakanan.text = Rekomendasi.makanan(keluhan)
+
+                // GET obat?booking_id=eq.N
+                val obat = api.getObat(key, "eq.$id")
+                binding.tvObat.text = if (obat.isEmpty()) {
+                    "Tidak ada obat"
+                } else {
+                    obat.joinToString("\n\n") {
+                        "${it.namaObat}\n${it.dosis}, ${it.aturanMinum} (${it.durasi})"
+                    }
+                }
+            } catch (e: Exception) {
+                Toast.makeText(this@DetailActivity, "Gagal memuat detail", Toast.LENGTH_SHORT).show()
+            }
+        }
     }
 
     override fun onSupportNavigateUp(): Boolean {

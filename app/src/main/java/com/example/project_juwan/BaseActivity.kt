@@ -11,6 +11,7 @@ import com.example.project_juwan.Home.HomeFragment
 import com.example.project_juwan.Konsultasi.KonsultasiFragment
 import com.example.project_juwan.Profil.ProfilFragment
 import com.example.project_juwan.Rekam.RekamFragment
+import com.example.project_juwan.Saran.SaranMakananFragment
 import com.example.project_juwan.databinding.ActivityBaseBinding
 
 class BaseActivity : AppCompatActivity() {
@@ -54,6 +55,10 @@ class BaseActivity : AppCompatActivity() {
                 }
                 R.id.nav_rekam -> {
                     replaceFragment(RekamFragment())
+                    true
+                }
+                R.id.nav_saran -> {
+                    replaceFragment(SaranMakananFragment())
                     true
                 }
                 R.id.nav_profil -> {
